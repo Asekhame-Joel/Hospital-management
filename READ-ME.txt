@@ -2,6 +2,7 @@ Department of Healthcare Administration and Hospital Management - Igbinedion Uni
 Static website (HTML5 + CSS3 + Tailwind CSS CDN + vanilla JavaScript).
 
 Deploy: upload the whole folder to cPanel public_html or drag it into Vercel. index.html is the homepage.
+Clean URLs such as /about and /news/nuc-approval are configured for cPanel (.htaccess) and Vercel (vercel.json); internal links use these routes.
 Pages: index, about, academics, research, faculty, student-experience, news (+ news/ article pages), admissions, contact.
 
 Content marked "awaiting confirmation" (yellow dashed boxes) needs official information:
